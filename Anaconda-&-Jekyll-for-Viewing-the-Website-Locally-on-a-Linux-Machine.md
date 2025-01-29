@@ -8,9 +8,10 @@
    $ mamba activate ruby-jekyll
    ```
 
-3. Get into the folder of this repository
+3. Get into the folder of this repository (and switch to whatever branch you want to view)
    ```
    $ cd quantom-collab.io
+   $ git checkout <branch>
    ```
 
 4. Install the Ruby dependencies required for this website
