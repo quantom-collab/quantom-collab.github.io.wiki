@@ -1,4 +1,4 @@
-1. Create a Conda environment. Let's name it `ruby-jekyll` here. (`mamba` is a variant of `conda`. You can also use `conda` with the `conda-forge` channel.)
+1. Create a Conda environment. Let's name it `ruby-jekyll` here. (`mamba` is a variant of `conda`. You can also use `conda` with the `conda-forge` channel to replace `mamba` here.)
    ```
    $ mamba create -n ruby-jekyll python=3 ruby gxx_linux-64
    ```
